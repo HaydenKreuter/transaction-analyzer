@@ -10,27 +10,27 @@ Maven isn't required. The project includes the Maven Wrapper (`mvnw`), which dow
 
 If a JDK isn't already installed, [download one](https://adoptium.net/temurin/releases/?version=21). Then verify that the wrapper is using Java 21 or later:
 
-```bash
-./mvnw -version
-```
+| macOS / Linux | Windows |
+|---|---|
+| `./mvnw -version` | `.\mvnw.cmd -version` |
 
-On Windows, use `mvnw.cmd` instead of `./mvnw` in every command.
+The Windows commands work in both Command Prompt and PowerShell.
 
 ## Build
 
 From the project root, build the executable JAR and run the test suite:
 
-```bash
-./mvnw clean package
-```
+| macOS / Linux | Windows |
+|---|---|
+| `./mvnw clean package` | `.\mvnw.cmd clean package` |
 
 ## Run
 
 The application reads `sample-input.json` from the current working directory. Run it from the project root:
 
-```bash
-java -jar target/transaction-analyzer.jar
-```
+| macOS / Linux | Windows |
+|---|---|
+| `java -jar target/transaction-analyzer.jar` | `java -jar target\transaction-analyzer.jar` |
 
 To analyze a different file, replace `sample-input.json` with your input before running the command. The application currently does not accept a file path as a command-line argument.
 
@@ -39,9 +39,9 @@ To analyze a different file, replace `sample-input.json` with your input before 
 
 Run the unit tests with:
 
-```bash
-./mvnw test
-```
+| macOS / Linux | Windows |
+|---|---|
+| `./mvnw test` | `.\mvnw.cmd test` |
 
 ## Assumptions
 
